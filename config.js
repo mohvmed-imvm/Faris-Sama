@@ -6,7 +6,7 @@
 
 window.BIRTHDAY_CONFIG = {
   // عنوان التاب في المتصفح
-  title: "Fares♡Sama",
+  title: "Faris♡Sama",
 
   // الرسالة الشخصية
   // تقدر تستخدم <br> عشان تنزل سطر
